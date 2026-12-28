@@ -178,7 +178,7 @@ Freelance | Self-employed | Top Rated Plus
 I'm interested in opportunities and conversations around **DevOps Engineering, Cloud and Platform Engineering, Test Automation, Quality Engineering, and Agentic AI**.
 
 - LinkedIn: [linkedin.com/in/nadia-abbas-ai](https://www.linkedin.com/in/nadia-abbas-ai/)
-- Email: [nadia.abbas.beekay@gmail.com](mailto:nadia.abbas.beekay@gmail.com)
+- Email: [nadia.abbas.beekay@gmail.com](mailto:nadia.abbas.beejay@gmail.com)
 
 ---
 
