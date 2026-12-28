@@ -18,11 +18,11 @@
 
 ## About me
 
-I'm a **DevOps & Test Automation Engineer with 5+ years of engineering experience**, focused on building reliable CI/CD pipelines, automating engineering workflows, and improving software delivery and release quality across desktop, web, and mobile environments.
+I'm a **DevOps & Test Automation Engineer** with 5+ years of engineering experience, focused on building reliable CI/CD pipelines, automating engineering workflows, and improving software delivery and release quality across desktop, web, and mobile environments.
 
-My work combines **DevOps engineering, cloud and infrastructure automation, Python development, and software test automation**. I enjoy transforming manual and repetitive engineering tasks into reliable, repeatable workflows, from debugging and bug fixes to pipeline diagnostics, test automation, and optimizing Continuous Integration and Continuous Delivery (CI/CD) processes.
+My work combines DevOps engineering, cloud and infrastructure automation, Python development, and software test automation. I enjoy transforming manual and repetitive engineering tasks into reliable, repeatable workflows, from debugging and bug fixes to pipeline diagnostics, test automation, and optimizing Continuous Integration and Continuous Delivery (CI/CD) processes.
 
-I build **agentic AI workflows**, developing Python-based automation that orchestrates multiple tools to support engineering analysis, Azure DevOps pipeline diagnostics, and troubleshooting.
+I build agentic AI workflows, developing Python-based automation that orchestrates multiple tools to support engineering analysis, Azure DevOps pipeline diagnostics, and troubleshooting.
 
 Currently, I work as a **R&D, Automation and DevOps Engineer at NI (National Instruments)**.
 
