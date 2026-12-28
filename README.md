@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nadia Abbas 👋</h1>
+<h1 align="center">Hi, I'm Nadia Abbas </h1>
 
 <h3 align="center">DevOps & Test Automation Engineer | CI/CD | Cloud & Infrastructure Automation | Agentic AI</h3>
 
