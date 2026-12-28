@@ -20,9 +20,9 @@
 
 I'm a **DevOps & Test Automation Engineer with 5+ years of engineering experience**, focused on building reliable CI/CD pipelines, automating engineering workflows, and improving software delivery and release quality across desktop, web, and mobile environments.
 
-My work combines **DevOps engineering, cloud and infrastructure automation, Python development, and software test automation**. I enjoy turning manual and repetitive engineering tasks into dependable, repeatable workflows, from pipeline diagnostics and agent health monitoring to orchestrated test execution.
+My work combines **DevOps engineering, cloud and infrastructure automation, Python development, and software test automation**. I enjoy transforming manual and repetitive engineering tasks into reliable, repeatable workflows, from debugging and bug fixes to pipeline diagnostics, test automation, and optimizing Continuous Integration and Continuous Delivery (CI/CD) processes.
 
-I also build **Python-based agentic automation** that coordinates multiple tools to support engineering analysis and troubleshooting. I'm particularly interested in the intersection of DevOps, Platform Engineering, Quality Engineering, and Agentic AI.
+I build AI agentic workflows, like **Python-based agentic automation** that coordinates multiple tools to support engineering analysis and troubleshooting in Azure DevOps. 
 
 Currently, I work as an **R&D, Automation and DevOps Engineer at NI (National Instruments)**.
 
@@ -93,8 +93,13 @@ Worked on automated testing across desktop, web, and mobile applications, includ
 
 ## Education
 
-- **Master's in Artificial Intelligence** | Brandenburg University of Technology Cottbus-Senftenberg (BTU)
-- **Bachelor of Science in Computer Science** | National University of Computer and Emerging Sciences (FAST)
+- **M.S.c Artificial Intelligence** | Brandenburg University of Technology Cottbus-Senftenberg (BTU) 2024-2026
+- **B.S.c Computer Science** | National University of Computer and Emerging Sciences (FAST) 2017-2021
+
+2021-2024: Software Engineer - Test Automation & DevOps at Ranorex, Idera Inc
+Austin, Texas, United States · Remote | Full-time
+2017-2024: Software DevOps Engineer | Automation Specialist at Upwork 
+Freelance | Self-employed | Top Rated Plus
 
 ## Connect
 
