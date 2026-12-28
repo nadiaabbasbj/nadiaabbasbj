@@ -22,7 +22,7 @@ I'm a **DevOps & Test Automation Engineer with 5+ years of engineering experienc
 
 My work combines **DevOps engineering, cloud and infrastructure automation, Python development, and software test automation**. I enjoy transforming manual and repetitive engineering tasks into reliable, repeatable workflows, from debugging and bug fixes to pipeline diagnostics, test automation, and optimizing Continuous Integration and Continuous Delivery (CI/CD) processes.
 
-I build AI agentic workflows, like **Python-based agentic automation** that coordinates multiple tools to support engineering analysis and troubleshooting in Azure DevOps. 
+I build **agentic AI workflows**, developing Python-based automation that orchestrates multiple tools to support engineering analysis, Azure DevOps pipeline diagnostics, and troubleshooting.
 
 Currently, I work as an **R&D, Automation and DevOps Engineer at NI (National Instruments)**.
 
