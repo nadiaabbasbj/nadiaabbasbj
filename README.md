@@ -98,6 +98,7 @@ Worked on automated testing across desktop, web, and mobile applications, includ
 
 2021-2024: Software Engineer - Test Automation & DevOps at Ranorex, Idera Inc
 Austin, Texas, United States · Remote | Full-time
+
 2017-2024: Software DevOps Engineer | Automation Specialist at Upwork 
 Freelance | Self-employed | Top Rated Plus
 
